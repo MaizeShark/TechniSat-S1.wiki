@@ -108,7 +108,7 @@
   <tbody>
     <tr>
       <td><strong>RT9712</strong></td>
-      <td><a href="https://www1.futureelectronics.com/doc/RICHTEK/RT9712CGF.pdf ">RT9712CGF</a></td>
+      <td><a href="https://www1.futureelectronics.com/doc/RICHTEK/RT9712CGF.pdf">RT9712CGF</a></td>
       <td>Slate Gray</td>
     </tr>
   </tbody>
