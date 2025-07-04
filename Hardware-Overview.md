@@ -116,6 +116,43 @@
 
 ---
 
+## On-Board Connectors & Headers
+
+The mainboard contains several unpopulated pin headers. The names `J1`, `J2`, and `J3` have been assigned by this project for documentation purposes and are **not printed on the PCB**. The colors are used to identify them in project-related images.
+
+<table>
+  <thead>
+    <tr>
+      <th>🔧 Connector</th>
+      <th>🎨 Color</th>
+      <th>📄 Description</th>
+      <th>📌 Status / Notes</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>J1</strong> (Unlabeled 4-Pin)</td>
+      <td>Light Blue</td>
+      <td>UART Serial Port (Transmit-Only)</td>
+      <td>✅ Active. Transmits a detailed bootlog and system messages. User input (RX) appears to be ignored. <a href="https://github.com/MaizeShark/TechniSat-S1/wiki/UART-Interface-(J1)-&-Bootlog">See details</a>.</td>
+    </tr>
+    <tr>
+      <td><strong>J2</strong> (Unlabeled)</td>
+      <td>Lime Green</td>
+      <td><em>(Purpose unknown)</em></td>
+      <td>⚠️ To be determined.</td>
+    </tr>
+    <tr>
+      <td><strong>J3</strong> (Unlabeled)</td>
+      <td>Pink</td>
+      <td><em>(Purpose unknown)</em></td>
+      <td>⚠️ To be determined.</td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
 ## 📝 Note
 
 This documentation is for the technical analysis and reverse engineering of the Technisat Isio S1 receiver.  
