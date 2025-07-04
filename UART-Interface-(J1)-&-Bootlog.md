@@ -1,4 +1,4 @@
-This page documents the primary serial console (UART) accessible via the 4-pin header labeled **J1** on the PCB. This interface provides crucial boot messages and access to the bootloader console.
+This page documents the primary serial interface accessible via an unpopulated 4-pin header, which I have named **J1**. This interface provides a one-way stream of crucial boot messages and system logs.
 
 ## Connection Parameters
 
