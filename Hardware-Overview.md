@@ -147,7 +147,7 @@ The mainboard contains several unpopulated pin headers. The names `J1`, `J2`, an
     <tr>
       <td><strong>J2</strong> (Unlabeled)</td>
       <td>Lime Green</td>
-      <td><em>(Purpose unknown)</em></td>
+      <td><em>seems to be JTAG</em></td>
       <td>⚠️ To be determined.</td>
     </tr>
     <tr>
