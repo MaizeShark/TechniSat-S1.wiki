@@ -39,7 +39,7 @@
     </tr>
     <tr>
       <td>📡 <strong>Satellite tuner IC</strong></td>
-      <td><a href="STV6110A">STV6110A</a><br><a href="https://www.linuxtv.org/wiki/index.php/ST_STV6110A">LinuxTV Info</a></td>
+      <td>2x <a href="STV6110A">STV6110A</a><br><a href="https://www.linuxtv.org/wiki/index.php/ST_STV6110A">LinuxTV Info</a></td>
       <td>Pink</td>
     </tr>
     <tr>
@@ -95,7 +95,7 @@
     </tr>
     <tr>
       <td>📡 <strong>LNB Power</strong></td>
-      <td><a href="https://www.alldatasheet.com/datasheet-pdf/view/169391/ALLEGRO/A8290.html">A8290T</a></td>
+      <td>2x <a href="https://www.alldatasheet.com/datasheet-pdf/view/169391/ALLEGRO/A8290.html">A8290T</a></td>
       <td>Maroon</td>
     </tr>
   </tbody>
