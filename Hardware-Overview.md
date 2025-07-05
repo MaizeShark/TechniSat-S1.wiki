@@ -38,6 +38,11 @@
       <td>Green</td>
     </tr>
     <tr>
+      <td>📡 <strong>Satellite tuner IC</strong></td>
+      <td><a href="STV6110A">STV6110A</a><br><a href="https://www.linuxtv.org/wiki/index.php/ST_STV6110A">LinuxTV Info</a></td>
+      <td>Pink</td>
+    </tr>
+    <tr>
       <td>📡 <strong>DVB-S2 FEC</strong></td>
       <td><a href="https://www.st.com/resource/en/data_brief/stv0900.pdf">STV0900B</a><br><a href="https://www.linuxtv.org/wiki/index.php/STMicroelectronics_STV0900">LinuxTV Info</a></td>
       <td>Cyan</td>
