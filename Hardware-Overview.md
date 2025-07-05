@@ -1,3 +1,6 @@
+>**Note:**
+      All Datasheets should also be availible under [docs/datasheets](../../tree/main/docs/datasheets)
+
 ## 📦 Core Components
 
 <table>
