@@ -1,5 +1,5 @@
 >**Note:**
-      All Datasheets should also be availible under [docs/datasheets](../../tree/main/docs/datasheets)
+      All Datasheets should also be availible under [docs/datasheets](../tree/main/docs/datasheets)
 
 ## 📦 Core Components
 
@@ -39,7 +39,7 @@
     </tr>
     <tr>
       <td>📡 <strong>Satellite tuner IC</strong></td>
-      <td>2x <a href="STV6110A">STV6110A</a><br><a href="https://www.linuxtv.org/wiki/index.php/ST_STV6110A">LinuxTV Info</a></td>
+      <td>2x <a href="https://www.st.com/resource/en/data_brief/cd00207925.pdf">STV6110A</a><br><a href="https://www.linuxtv.org/wiki/index.php/ST_STV6110A">LinuxTV Info</a></td>
       <td>Pink</td>
     </tr>
     <tr>
