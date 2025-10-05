@@ -13,6 +13,7 @@ This document outlines the pin connections for the front PCB based on hardware o
 
 *   **Microcontroller (MCU) & VFD Driver:** `TMP87CH75FG-6CP9`
 *   **MCU-SOC communication**: the TMP87CH75FG communicates as an I²C slave with the address ``0x70``
+*   **Voltages**: Logic Level (at least i²C) = 3V3, VDD = 5V
 *   **VFD (Vacuum Fluorescent Display):** 16x01 (16 characters, 1 line)
 
 ### FFC to MCU Pin Mapping
